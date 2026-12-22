@@ -4,11 +4,11 @@
 
 这里记录将 Xperia 的 360 Reality Audio 功能移植到 Windows 的过程，重点是 **360 Upmix**。目标是让普通立体声音乐、影片与游戏通过耳机呈现空间感。输入仍是常规 PCM，原生 360 Reality Audio 对象音轨的解码不在本次研究范围内。
 
-[下载 Windows x64 研究预览版](https://github.com/Aestate/360-Reality-Audio-Windows/releases/tag/v0.12.0) · [阅读实验记录](RESEARCH.md) · [核对文件校验值](SHA256SUMS)
+[下载 Windows x64 研究预览版](https://github.com/Aestate/360-Reality-Audio-Windows/releases/tag/v0.12.0) · [阅读实验记录](RESEARCH.md) · [下载源码与构建](SOURCE.md) · [核对文件校验值](SHA256SUMS)
 
 ## 0.12.0 · Windows 研究预览版
 
-适用于 Windows 10 2004 及以上和 Windows 11 的 x64 电脑。Release 提供一个自包含的 Windows 程序，含 WinUI 界面、音频处理对象（APO）、管理助手和输出验证工具。仓库保留研究记录，未提供移植源码、手机安装包、原始固件或试听素材。
+适用于 Windows 10 2004 及以上和 Windows 11 的 x64 电脑。Release 提供一个自包含的 Windows 程序，含 WinUI 界面、音频处理对象（APO）、管理助手和输出验证工具。仓库保留研究记录，Release 同时提供 Windows 源码包，含 C++ 处理核心、WinUI 界面、设备绑定与还原代码、构建脚本和必要的处理数据。[源码与构建说明](SOURCE.md)介绍各部分来源、构建步骤和验证范围。
 
 | 场景 | 用途 |
 | --- | --- |
